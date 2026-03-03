@@ -1,10 +1,10 @@
 {
-  "name": "mcp-server-ddd-sample",
+  "name": "@iflow-mcp/alexandresanlim-mcp-server-ddd-sample",
   "version": "1.0.0",
   "type": "module",
   "main": "./build/main.js",
   "bin": {
-    "mcp-server-ddd-sample": "./build/main.js"
+    "iflow-mcp-alexandresanlim-mcp-server-ddd-sample": "./build/main.js"
   },
   "files": [
     "build",
